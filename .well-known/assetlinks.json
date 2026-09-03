@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gardenreading",
+      "sha256_cert_fingerprints": [
+        "A5:DC:15:3A:D9:8F:92:90:63:DE:D9:A1:45:01:89:82:15:9F:DE:A8:20:6A:31:0C:19:A8:25:B4:5E:D4:D0:E4"
+      ]
+    }
+  }
+]
